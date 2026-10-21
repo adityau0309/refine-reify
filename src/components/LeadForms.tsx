@@ -9,7 +9,7 @@ import * as content from "../lib/site-content";
  * GOOGLE APPS SCRIPT WEB APP URL
  */
 export const WEB_APP_URL =
-  "https://script.google.com/macros/s/AKfycbwRKT2otw6Lv2nEctE2il3OIRtau_AqzVzmh4H5-oPRHllrNr74pWYDb4Dwm0UnlaY3Wg/exec";
+  "https://script.google.com/macros/s/AKfycbyASOyhjOFXpEr7Hw-PAvviEzSZhHS2Aon1f03MhJ4z50o3wi0PBIWgGYP96UEPJml4sg/exec";
 
 /**
  * Submits payload to Google Apps Script as text/plain to avoid CORS preflight OPTIONS requests.
