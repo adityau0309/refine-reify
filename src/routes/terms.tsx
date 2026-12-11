@@ -5,7 +5,7 @@ import {
   ButtonSecondary,
   WhatsAppButton,
 } from "../components/recify";
-import { fullPricing, global } from "../lib/site-content";
+import { fullPricing } from "../lib/site-content";
 
 export const Route = createFileRoute("/terms")({
   component: TermsPage,
@@ -57,10 +57,10 @@ function TermsPage() {
               until we have verified client data to support them.
             </Block>
             <Block title="Contact">
-              Questions about these terms:{" "}
-              <a href={global.email} className="font-bold text-primary hover:underline">
-                {global.emailLabel}
-              </a>
+              Questions about these terms? Reach out via our{" "}
+              <Link to="/contact" className="font-bold text-primary hover:underline">
+                contact page
+              </Link>
               .
             </Block>
           </div>

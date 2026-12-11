@@ -818,12 +818,6 @@ export function ContactForm() {
         {submitting ? "Sending..." : "Book a fit call"}
         <ArrowRight className="h-4 w-4" />
       </button>
-      <p className="mt-4 text-sm text-muted-foreground">
-        Or email{" "}
-        <a href={content.global.email} className="font-bold text-primary hover:underline">
-          {content.global.emailLabel}
-        </a>
-      </p>
     </form>
   );
 }

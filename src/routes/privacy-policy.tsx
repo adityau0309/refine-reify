@@ -5,7 +5,7 @@ import {
   ButtonSecondary,
   WhatsAppButton,
 } from "../components/recify";
-import { securityPage, global } from "../lib/site-content";
+import { securityPage } from "../lib/site-content";
 
 export const Route = createFileRoute("/privacy-policy")({
   component: PrivacyPage,
@@ -63,10 +63,10 @@ function PrivacyPage() {
             <Block title="What we don't claim">{securityPage.disclaimer}</Block>
             <Block title="Retention, deletion and contact">
               Data retention and deletion follow a defined process, and access is revoked at
-              offboarding. For access, correction or deletion requests, contact{" "}
-              <a href={global.email} className="font-bold text-primary hover:underline">
-                {global.emailLabel}
-              </a>
+              offboarding. For access, correction or deletion requests, reach out via our{" "}
+              <Link to="/contact" className="font-bold text-primary hover:underline">
+                contact page
+              </Link>
               .
             </Block>
           </div>

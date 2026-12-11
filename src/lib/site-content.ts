@@ -373,8 +373,6 @@ export const faqTeaser = {
 export const global = {
   whatsapp: "https://wa.me/919428513418",
   whatsappLabel: "WhatsApp",
-  email: "mailto:hello@recify.in",
-  emailLabel: "hello@recify.in",
   phone: "+91 94285 13418",
   phoneHref: "https://wa.me/919428513418",
 };

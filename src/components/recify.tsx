@@ -801,13 +801,7 @@ export function ContactDetails() {
             <p className="text-sm font-bold uppercase tracking-wider text-muted-foreground">
               Direct contact
             </p>
-            <a
-              href={content.global.email}
-              className="mt-3 block text-lg font-bold text-primary hover:underline"
-            >
-              {content.global.emailLabel}
-            </a>
-            <div className="mt-6 space-y-3">
+            <div className="mt-4 space-y-3">
               {contactPage.phones.map((phone) => (
                 <a
                   key={phone.label}
